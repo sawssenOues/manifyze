@@ -1,0 +1,3 @@
+id,SKU,Store,PalletID,ScanID,UPC,Description,Category,Subcategory,Subcategory2,Brand,ModelNumber,Size,Color,Notes,Quantity,AppxEXTRetail,AppxUnitRetail,ApproxEXTWholesaleValue,ApproxUnitWholesaleValue,PricePercent,YourEXTPrice,YourUnitPrice,PercentLoadQuantity,PercentLoadPrice,ProductID,price
+15362316,DAAV-LN-TEA,,,0,8600053801078,"Lemonolina (15 tea bags/unit)",Cosmetics/HBA,,"Zaatarius Brand",,,,,"8 pouches per case, 15 pyramid tea bags",8000,79920.00,9.99,0.00,0.00,0.00,8000.00,1.00,47.62,47.62,93649,16800.00
+15362317,DAAV-LN-TEA,,,B09PMZCCMB,8600053801146Â ,"Cinnamolina (15 tea bags/unit)",Cosmetics/HBA,,"Zaatarius Brand",,,,,"8 pouches per case, 15 pyramid tea bags",8800,87912.00,9.99,0.00,0.00,0.00,8800.00,1.00,52.38,52.38,93649,16800.00
